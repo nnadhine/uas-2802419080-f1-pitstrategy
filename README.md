@@ -74,5 +74,4 @@ Notes:
 
 ## Use of AI tools
 
-I used ChatGPT (OpenAI) to assess the project's feasibility and to suggest methods. I used Claude (Anthropic) to write and debug the notebook and dashboard code, and to draft the report and check its grammar and spelling. I reran the notebook myself, and every number in the report comes from that run. Details and example prompts are in the Appendix of the report.
-
+I used ChatGPT (OpenAI) and Claude (Anthropic) to discuss the project's feasibility, identify potential analytical approaches, and explore relevant aspects of Formula 1 data. Claude assisted with writing and explaining the Python notebook code, developing the HTML dashboard, and drafting the report. ChatGPT was used to review and correct the report's grammar and spelling. I independently reran the notebook and verified the reported results. Further details and example prompts are provided in the Appendix.
