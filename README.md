@@ -37,7 +37,7 @@ Why not FastF1 directly? Since October 2026, uncached FastF1 sessions need a pai
 ```
 uas-2802419080-f1-pitstrategy/
 ├── README.md
-├── report/Report\_2802419080\_<Name>.docx   final report (+ figures/ used in the report)
+├── report/Report\_Enterprise Analytics - Final Report - 2802419080.pdf   final report (+ figures/ used in the report)
 ├── notebook/2802419080\_analysis.ipynb      Steps 1–5, outputs saved
 ├── dashboard/dashboard.html                built by the notebook (Step 5)
 ├── dashboard/template.html                 dashboard layout; the notebook inserts the data
